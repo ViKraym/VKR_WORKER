@@ -24,10 +24,9 @@ synergy-worker-practice-py/
 
 1. **Клонируйте репозиторий** или скачайте файлы проекта в одну папку:
    ```bash
-   git clone https://github.com
+   git clone https://github.com](https://github.com/ViKraym/VKR_WORKER
    cd synergy-worker-practice-py
-   ```
-   *(При загрузке в свой репозиторий замените ссылку на актуальную).*
+   ```   
 
 2. **Запустите главный модуль** из терминала:
    * На Linux / macOS:
