@@ -24,7 +24,7 @@ synergy-worker-practice-py/
 
 1. **Клонируйте репозиторий** или скачайте файлы проекта в одну папку:
    ```bash
-   git clone https://github.com](https://github.com/ViKraym/VKR_WORKER
+   git clone https://github.com/ViKraym/VKR_WORKER/tree/main
    cd synergy-worker-practice-py
    ```   
 
